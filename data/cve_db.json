@@ -1,0 +1,152 @@
+[
+  {
+    "service": "openssh",
+    "version_contains": ["7.2"],
+    "cves": [
+      {
+        "id": "CVE-2016-6210",
+        "severity": "medium",
+        "summary": "OpenSSH before 7.3 allows remote attackers to enumerate valid usernames via a timing side-channel in password authentication.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2016-6210"
+      }
+    ]
+  },
+  {
+    "service": "vsftpd",
+    "version_contains": ["2.3.4"],
+    "cves": [
+      {
+        "id": "CVE-2011-2523",
+        "severity": "critical",
+        "summary": "vsftpd 2.3.4 contains a backdoor triggered by a ':)' smiley in the username, giving a remote root shell.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2011-2523"
+      }
+    ]
+  },
+  {
+    "service": "apache",
+    "version_contains": ["2.4.49"],
+    "cves": [
+      {
+        "id": "CVE-2021-41773",
+        "severity": "critical",
+        "summary": "Path traversal and remote code execution in Apache HTTP Server 2.4.49 via crafted URI path.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773"
+      }
+    ]
+  },
+  {
+    "service": "apache",
+    "version_contains": ["2.4.50"],
+    "cves": [
+      {
+        "id": "CVE-2021-42013",
+        "severity": "critical",
+        "summary": "Incomplete fix for CVE-2021-41773; path traversal/RCE still exploitable in Apache HTTP Server 2.4.50.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"
+      }
+    ]
+  },
+  {
+    "service": "proftpd",
+    "version_contains": ["1.3.3c"],
+    "cves": [
+      {
+        "id": "CVE-2011-4130",
+        "severity": "critical",
+        "summary": "Backdoored ProFTPD 1.3.3c source distribution allows arbitrary remote command execution.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2011-4130"
+      }
+    ]
+  },
+  {
+    "service": "samba",
+    "version_contains": ["3.5", "4.4", "4.5", "4.6.0", "4.6.1", "4.6.2", "4.6.3"],
+    "cves": [
+      {
+        "id": "CVE-2017-7494",
+        "severity": "critical",
+        "summary": "\"SambaCry\" - remote code execution via a writable share, allowing an attacker to upload and execute a shared library.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"
+      }
+    ]
+  },
+  {
+    "service": "redis",
+    "version_contains": [""],
+    "cves": [
+      {
+        "id": "CVE-2022-0543",
+        "severity": "critical",
+        "summary": "Lua sandbox escape in Redis on Debian/Ubuntu packages leading to remote code execution.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2022-0543"
+      },
+      {
+        "id": "ADVISORY-REDIS-NOAUTH",
+        "severity": "high",
+        "summary": "Redis exposed without 'requirepass' set allows any network client full read/write/eval access.",
+        "reference": "https://redis.io/docs/management/security/"
+      }
+    ]
+  },
+  {
+    "service": "iis",
+    "version_contains": ["6.0"],
+    "cves": [
+      {
+        "id": "CVE-2017-7269",
+        "severity": "critical",
+        "summary": "Buffer overflow in the WebDAV service (ScStoragePathFromUrl) of IIS 6.0 allows remote code execution.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2017-7269"
+      }
+    ]
+  },
+  {
+    "service": "mysql",
+    "version_contains": ["5.5", "5.6.0", "5.6.1", "5.6.2", "5.6.3"],
+    "cves": [
+      {
+        "id": "CVE-2012-2122",
+        "severity": "high",
+        "summary": "Authentication bypass in MySQL/MariaDB where repeated login attempts can succeed with an incorrect password due to a memcmp() return-value bug.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2012-2122"
+      }
+    ]
+  },
+  {
+    "service": "openssl",
+    "version_contains": ["1.0.1a", "1.0.1b", "1.0.1c", "1.0.1d", "1.0.1e", "1.0.1f"],
+    "cves": [
+      {
+        "id": "CVE-2014-0160",
+        "severity": "critical",
+        "summary": "\"Heartbleed\" - an out-of-bounds read in the TLS heartbeat extension leaks process memory, including private keys and credentials.",
+        "reference": "https://nvd.nist.gov/vuln/detail/CVE-2014-0160"
+      }
+    ]
+  },
+  {
+    "service": "telnet",
+    "version_contains": [""],
+    "cves": [
+      {
+        "id": "ADVISORY-TELNET-CLEARTEXT",
+        "severity": "high",
+        "summary": "Telnet transmits credentials and session data in cleartext; use SSH instead.",
+        "reference": "https://www.cisa.gov"
+      }
+    ]
+  },
+  {
+    "service": "ftp",
+    "version_contains": [""],
+    "cves": [
+      {
+        "id": "ADVISORY-FTP-CLEARTEXT",
+        "severity": "medium",
+        "summary": "Unencrypted FTP transmits credentials in cleartext and is susceptible to interception; prefer SFTP/FTPS.",
+        "reference": "https://www.cisa.gov"
+      }
+    ]
+  }
+]
